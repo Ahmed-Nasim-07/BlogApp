@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogApp</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+</head>
+
+<body class="min-vh-100 d-flex flex-column">
+
+    <header class="bg-dark text-white py-3 sticky-top">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap gap-3">
+
+            <h1 class="mb-0 fs-3">Bloppy..</h1>
+
+            <nav class="d-flex align-items-center flex-wrap gap-3">
+                <a href="/" class="text-white text-decoration-none">Home</a>
+                <!-- <a href="/about" class="text-white text-decoration-none">About</a> -->
+                <a href="/profile" class="text-white text-decoration-none">Profile</a>
+                <a href="/create" class="btn btn-primary">Create Post</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="flex-grow-1">
+        {% block content %}
+        {% endblock content %}
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <p class="mb-0">&copy; 2026 BlogApp. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+
+</body>
+</html>
