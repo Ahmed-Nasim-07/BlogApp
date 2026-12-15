@@ -1,0 +1,15 @@
+
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="container text-center py-5">
+    <h1 class="display-4 fw-bold text-danger">Oops!</h1>
+    <h3 class="mb-3">Something went wrong.</h3>
+    <p class="text-secondary mb-4">{{ status_code }} Error</p>
+    <p class="text-secondary mb-4">{{ message }}</p>
+
+    <a href="/" class="btn btn-primary">Back to Home</a>
+</div>
+
+{% endblock content %}

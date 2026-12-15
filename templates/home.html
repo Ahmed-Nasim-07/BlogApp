@@ -26,7 +26,7 @@
                 {{ post.content[:200] }}{% if post.content|length > 200 %}...{% endif %}
             </p>
 
-            <a href="/posts/{{ post.id }}" class="btn btn-outline-primary btn-sm">
+            <a href="{{ url_for('get_post_page',post_id=post.id) }}" class="btn btn-outline-primary btn-sm">
                 Read More
             </a>
 
